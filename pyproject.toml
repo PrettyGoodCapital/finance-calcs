@@ -144,6 +144,7 @@ verbose = true
 abi3 = true
 module = "finance_calcs"
 path = "."
+env = { PYO3_BUILD_EXTENSION_MODULE = "1" }
 
 [tool.hatch.build.targets.sdist]
 artifacts = []
